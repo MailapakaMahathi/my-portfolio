@@ -116,8 +116,7 @@ const projects = [
     description: "An AI-powered voice receptionist that enables patients to check doctor availability, book appointments, and cancel appointments through natural voice conversations.",
     tags: ["Python", "FastAPI", "React", "Gemini AI", "Pipecat", "ElevenLabs"],
     link: "https://github.com/MailapakaMahathi/MediVoice-AI"
-}
-  
+},
 {
   number: "07",
   title: "DineFlow",
