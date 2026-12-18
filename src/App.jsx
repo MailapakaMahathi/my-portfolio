@@ -117,6 +117,17 @@ const projects = [
     tags: ["Python", "FastAPI", "React", "Gemini AI", "Pipecat", "ElevenLabs"],
     link: "https://github.com/MailapakaMahathi/MediVoice-AI"
 }
+  
+{
+  number: "07",
+  title: "DineFlow",
+  category: "JAVA · DESKTOP APPLICATION",
+  description:
+    "A Java-based restaurant management system that streamlines food ordering, menu management, inventory tracking, automated billing, vendor SMS notifications, and sales reporting through an integrated desktop application.",
+  tags: ["Java 17","JavaFX","MySQL","JDBC","HTML","CSS","JavaScript","Twilio","OpenPDF"],
+  link: "https://github.com/MailapakaMahathi/DineFlow"
+}
+
 ];
 
 const reveal = {
