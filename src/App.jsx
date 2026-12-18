@@ -263,7 +263,7 @@ function App() {
           <SectionHeading eyebrow="SELECTED WORK" title="Things I've" accent="built."/>
           <div className="projects-grid">
             {projects.map((project,i)=><motion.article className="project-card" key={project.number} variants={reveal} initial="hidden" whileInView="visible" viewport={{once:true}} transition={{delay:i*.07}}>
-              <div className="project-top"><span>{project.number} / 04</span><a
+              <div className="project-top"><span>{project.number} / 07</span><a
   href={project.link}
   target="_blank"
   rel="noopener noreferrer"
