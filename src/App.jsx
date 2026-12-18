@@ -64,7 +64,7 @@ const skills = [
   },
   {
     title: "Tools & Technologies",
-    items: ["AWS Fundamentals", "Git", "GitHub", "Docker", "Postman", "VS Code"],
+    items: ["AWS Fundamentals", "Git", "GitHub", "Docker", "Postman", "VS Code", "Eclipse", "Spring tool suite(STS)"],
     icon: Terminal
   }
 ];
